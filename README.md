@@ -80,11 +80,11 @@ This **README** file shows the general structure of the **Continuing Education**
 <details>
 <summary><strong>Click to view featured projects</strong></summary>
 
+* **[Pachaug College Information System (PaCIS)](https://github.com/HeinoPortfolio/Pachaug-College-Information-System)** *(Full-stack application)* — Systems engineering & SDLC architecture hub for PaCIS—a 100% offline-first Flutter/Dart app with dual-engine SQLite & Hive persistence. Demonstrates end-to-end pre-code governance: operational analysis, requirements traceability (BRD/SRS), data modeling (SDD), wireframes, and QA test planning.
 * **[My School Scheduler Project](https://github.com/HeinoPortfolio/AndroidProject)** *(Android Development)* — Built an Android application allowing students to manage academic term schedules for a fictitious school. Completed as the capstone for a Bachelor's in Software Development.
   * :information_source: *Note: This repository is currently private and available upon request for interviews.*
 * **[Savings Tracker](https://github.com/HeinoPortfolio/CS690-FinalProject)** *(Financial Management)* — A C# console application developed with **Spectre Console** to help users manage finances, track daily expenses, and meet savings goals. Includes full software engineering documentation, requirements, and system diagrams.
 * **[Crime Rate & Unemployment Analysis](https://heinoportfolio.github.io/MatthewHeino_Final-Project-Report.html)** *(Data Analytics)* — Investigated temporal-spatial changes in unemployment rates across the contiguous USA to evaluate graphical and mathematical correlations with crime rates.
-* **[Pachaug College Information System (PaCIS)](https://github.com/HeinoPortfolio/Pachaug-College-Information-System)** *(Full-stack application)* — Systems engineering & SDLC architecture hub for PaCIS—a 100% offline-first Flutter/Dart app with dual-engine SQLite & Hive persistence. Demonstrates end-to-end pre-code governance: operational analysis, requirements traceability (BRD/SRS), data modeling (SDD), wireframes, and QA test planning.
 
 </details>
 
